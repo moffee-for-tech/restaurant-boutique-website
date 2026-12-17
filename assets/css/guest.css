@@ -15,3 +15,10 @@
 
 .guest-status,.demo-note{grid-column:1/-1;font:15px/1.45 Arial;letter-spacing:normal;text-transform:none}
 .demo-note{border-left:3px solid #ba6957;padding-left:12px}
+
+/* Keep the welcome screen and transition layers aligned with the home hero. */
+.page-load-animation .preloader-bg,
+.page-load-animation .preloader-image-color,
+.section.page-load-bg-color {
+  background-color: var(--body-bg-dark);
+}
