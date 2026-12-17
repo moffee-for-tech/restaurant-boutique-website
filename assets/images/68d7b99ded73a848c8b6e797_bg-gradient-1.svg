@@ -3,9 +3,9 @@
     <title>Oval Copy@1x</title>
     <defs>
         <linearGradient x1="50.9267542%" y1="56.6899983%" x2="45.8886999%" y2="10.1833951%" id="linearGradient-1">
-            <stop stop-color="#BA5D48" offset="0%"></stop>
-            <stop stop-color="#2A0800" stop-opacity="0" offset="40.900896%"></stop>
-            <stop stop-color="#BA5D48" offset="100%"></stop>
+            <stop stop-color="#98435e" offset="0%"></stop>
+            <stop stop-color="#521d32" stop-opacity="0" offset="40.900896%"></stop>
+            <stop stop-color="#98435e" offset="100%"></stop>
         </linearGradient>
         <filter x="-54.8%" y="-20.6%" width="209.7%" height="141.2%" filterUnits="objectBoundingBox" id="filter-2">
             <feGaussianBlur stdDeviation="100" in="SourceGraphic"></feGaussianBlur>

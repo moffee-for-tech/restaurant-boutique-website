@@ -1,0 +1,7 @@
+.inbox
+.env*
+.vercel
+server.js
+test.js
+README.md
+palettes.*
