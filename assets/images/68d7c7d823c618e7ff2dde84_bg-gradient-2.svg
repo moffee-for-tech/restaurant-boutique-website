@@ -4,7 +4,7 @@
     <defs>
         <linearGradient x1="69.7662662%" y1="88.875964%" x2="31.5869789%" y2="10.1833951%" id="linearGradient-1">
             <stop stop-color="#6B3226" offset="0%"></stop>
-            <stop stop-color="#98435e" offset="100%"></stop>
+            <stop stop-color="#BA5D48" offset="100%"></stop>
         </linearGradient>
         <filter x="-54.8%" y="-43.6%" width="209.7%" height="187.2%" filterUnits="objectBoundingBox" id="filter-2">
             <feGaussianBlur stdDeviation="100" in="SourceGraphic"></feGaussianBlur>

@@ -1,23 +1,17 @@
-:focus-visible{outline:3px solid #c5a46d;outline-offset:4px}
-.guest{width:min(92vw,480px);max-height:90dvh;background:#faf3eb;color:#521d32;border:0;padding:clamp(22px,4vw,40px);border-radius:12px;font:16px/1.45 Arial,sans-serif}
-.guest::backdrop{background:#300e1cde}
+:focus-visible{outline:3px solid #ba6957;outline-offset:4px}
+.guest{width:min(92vw,480px);max-height:90dvh;background:#f3eeed;color:#471b10;border:0;padding:clamp(22px,4vw,40px);border-radius:12px;font:16px/1.45 Arial,sans-serif}
+.guest::backdrop{background:#180500de}
 .guest small{letter-spacing:.2em}
 .guest h2{font:normal 36px/1.15 Georgia,serif;margin:16px 0}
 .guest label{display:block;margin:10px 0;font:14px Arial}
-.guest :is(input,textarea){display:block;width:100%;padding:10px;border:1px solid #b9999d;background:white;color:#521d32;font-size:16px;margin-top:4px;border-radius:4px}
-.guest button[type=submit]{width:100%;padding:14px;background:#521d32;color:white;border-radius:6px}
+.guest :is(input,textarea){display:block;width:100%;padding:10px;border:1px solid #e2c6bf;background:white;color:#471b10;font-size:16px;margin-top:4px;border-radius:4px}
+.guest button[type=submit]{width:100%;padding:14px;background:#471b10;color:white;border-radius:6px}
 .guest .dismiss{position:absolute;right:12px;top:10px;background:none;font-size:30px;width:44px;height:44px}
 .guest-status{grid-column:1/-1;font:16px/1.5 Arial;margin:12px 0}
 .guest-status:empty{display:none}
-.form select option{color:#521d32;background:white}
+.form select option{color:#471b10;background:white}
 .form input[type=date],.form select{min-width:0;max-width:100%}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition-duration:0s!important;animation-duration:.01ms!important}}
 
-/* Burgundy Elegance */
-:root{--champagne:#c5a46d;--wine:#521d32;--ivory:#faf3eb}
-::selection{background:var(--champagne);color:#300e1c}
-.form .form-submit-button,.guest button[type=submit],.dot-animation{background-color:var(--champagne);color:#300e1c}
-.form .form-submit-button:hover,.guest button[type=submit]:hover{background-color:var(--ivory);border-color:var(--wine);color:var(--wine)}
-.guest{border-top:4px solid var(--champagne)}
 .guest-status,.demo-note{grid-column:1/-1;font:15px/1.45 Arial;letter-spacing:normal;text-transform:none}
-.demo-note{border-left:3px solid var(--champagne);padding-left:12px}
+.demo-note{border-left:3px solid #ba6957;padding-left:12px}
